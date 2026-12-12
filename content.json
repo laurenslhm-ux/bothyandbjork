@@ -1,0 +1,190 @@
+{
+  "_hinweis": "Neue Beiträge in posts[], neue Produkte in products[] eintragen. Anleitung in README.md. Slug = URL hinter #, z. B. #akte-03-... . Reihenfolge = Anzeigereihenfolge (neueste oben eintragen).",
+  "site": {
+    "name": "Bothy & Björk",
+    "place": "Hamburg, DE",
+    "title": "Bothy & Björk — Akten, Objekte, Bothy | Understatement Luxury, Kunstrecht & Provenienz",
+    "description": "Bothy & Björk ist ein Journal über Understatement Luxury und Understatement-Konsum: Akten zu Kunstrecht, Provenienz, Financial Crime und Sanktionen, kuratierte Sammlerstücke und ein Haus in Schweden.",
+    "heroTitle": "akten / objekte / bothy",
+    "heroLede": "bothy & björk ist ein journal über understatement luxury und understatement-konsum: akten mit legal-bezug, kuratierte objekte und ein haus in schweden — dinge, die bleiben, und die geschichten, die stimmen müssen, damit sie es dürfen.",
+    "manifest": {
+      "statement": "understatement luxury — die wahren werte der qualität und des lebens schätzen.",
+      "paragraphs": [
+        "kein logo, kein gold, keine inszenierung. stattdessen holz, leinen, antiquitäten und designklassiker, die mit den jahren besser werden statt schlechter. weniger kaufen, besser behalten — das ist understatement-konsum.",
+        "der name ist das programm: die bothy ist die schottische schutzhütte — einfach, offen, für jeden da, der sie braucht. björk ist schwedisch für birke. schottland und skandinavien, schutz und licht.",
+        "und weil echte qualität keine behauptung braucht, sondern eine geschichte, die stimmt, gehört hier beides zusammen: objekte und die bothy auf der einen seite — akten mit legal-bezug auf der anderen. woher ein stück kommt, wem es gehört hat und ob das alles so wahr ist, wie es erzählt wird: das wird hier auf konkrete gesetze gestützt und fachlich aufgerollt. keine rechtsberatung."
+      ]
+    },
+    "email": "hej@bothyandbjork.com"
+  },
+  "posts": [
+    {
+      "slug": "akte-02-hamburger-akte",
+      "category": "akten",
+      "kicker": "akte 02 / veröffentlicht",
+      "date": "2026-12-12",
+      "title": "die hamburger akte",
+      "seoTitle": "Die Hamburger Akte: Ägyptische Antiquitäten, ein Urteil und 32 Millionen Euro",
+      "teaser": "ägyptische antiquitäten, ein urteil und 32 millionen euro einziehung — provenienz, geldwäsche und kulturgutschutz, ausführlich aufgerollt.",
+      "image": "assets/kollage-hamburger-akte.jpg",
+      "imageAlt": "Bothy & Björk Akte 02, Hamburger Akte: Papierkollage mit schwarz-weißer Büste einer ägyptischen Herrscherin über der Hamburger Speicherstadt — Provenienz, Geldwäsche und Kulturgutschutz",
+      "caption": "kollage ägyptische büsten, speicherstadt hamburg",
+      "body": [
+        "Es gibt Fälle, bei denen Du schon an den Objekten spürst, dass hier mehr verhandelt wird als der Preis einer Skulptur. Eine Büste der Kleopatra, eine Stele mit dem Namen Tutanchamuns, die Grabausstattung einer Prinzessin und ein goldener Sarkophag sind keine gewöhnlichen Handelsgüter. Sie tragen Jahrtausende in sich, und sie gehören zu einer Geschichte, die weit über einen Kaufvertrag, eine Rechnung oder eine Vitrine in einem Museum hinausreicht. Genau deshalb lohnt es sich, an einem Sonntag in Ruhe auf den Hamburger Antiquitätenfall zu schauen, über den The Art Newspaper am 31. August 2026 berichtet hat. Am 24. August 2026 verurteilte ein Hamburger Strafgericht zwei Kinder eines deutschen Antiquitätenhändlers wegen Geldwäsche. Das Gericht ordnete die Einziehung von 32 Millionen Euro aus den Erlösen der Verkäufe an und verhängte Geldstrafen von insgesamt mehr als 120.000 Euro. Die Namen der Verurteilten wurden in der Berichterstattung nicht offengelegt, und sie werden auch hier nicht genannt.",
+        "Schon diese wenigen Sätze enthalten mehrere Ebenen, die Du auseinanderhalten solltest. Es gibt ein Urteil eines deutschen Gerichts gegen zwei Personen wegen Geldwäsche. Es gibt eine Einziehungsentscheidung über 32 Millionen Euro. Es gibt Vorwürfe gegen weitere Personen in anderen Ländern, die nicht mit diesem Urteil gleichgesetzt werden dürfen. Und es gibt Museen, die Objekte gekauft haben, deren Herkunft heute in einem anderen Licht erscheint. Wer den Fall verstehen möchte, muss diese Ebenen trennen, statt aus einer Schlagzeile eine einzige große Schuldzuweisung zu machen.",
+        "Nach dem Bericht waren die beiden Verurteilten an Verkäufen an ein Museum in den Vereinigten Arabischen Emiraten beteiligt. Genannt werden eine Büste der Kleopatra, eine Stele mit dem Namen Tutanchamuns und die Grabausstattung einer Prinzessin. Diese und weitere angeblich in Ägypten geplünderte Artefakte sollen an den Louvre Abu Dhabi verkauft worden sein. Hinzu kommt ein goldener Sarkophag, den das Metropolitan Museum of Art in New York erworben hatte. Die Verkäufe an beide Museen summieren sich nach dem Bericht auf 70 Millionen Euro. Allein diese Zahl zeigt Dir, in welcher Größenordnung sich der Handel mit herausragenden ägyptischen Antiquitäten bewegen kann, wenn Provenienz, Seltenheit und institutionelle Nachfrage zusammentreffen.",
+        "Die Einziehung von 32 Millionen Euro teilte sich nach dem Bericht in 26 Millionen Euro bei der einen verurteilten Person und 6 Millionen Euro bei der anderen. Die Geldstrafen lagen bei mehr als 90.000 Euro beziehungsweise mehr als 30.000 Euro. Beide haben Berufung eingelegt und sich gegenüber der Zeitung nicht geäußert. Ein zusätzlicher Anklagepunkt gegen eine der beiden Personen wegen bandenmäßiger Hehlerei wurde aus Mangel an Beweisen fallen gelassen. Auch dieser Punkt gehört zu einer fairen Darstellung. Ein Gericht hat wegen Geldwäsche verurteilt, es hat eine sehr hohe Einziehung angeordnet, und es hat zugleich einen weiteren Vorwurf nicht weiterverfolgt, weil die Beweise dafür nicht ausreichten. Die Berufung bedeutet außerdem, dass Du das Urteil als gerichtliche Entscheidung ernst nehmen solltest, ohne so zu tun, als sei jede Rechtsfrage damit bereits endgültig abgeschlossen.",
+        "Mehr als sieben Jahre nach der Beschlagnahme des goldenen Sarkophags in New York, durch die der Fall öffentlich wurde, ist dies nach dem Bericht das erste Urteil in Europa zu diesen Geschäften. Die Ermittlungen waren von der Antiquities Trafficking Unit der Staatsanwaltschaft von Manhattan unter Matthew Bogdanos angestoßen worden. Die Transaktionen sollen über einen französischen Händler gelaufen sein, der in Paris wegen bandenmäßigen Betrugs angeklagt ist. Auch hier gilt die Trennung von Vorwurf und Urteil. Eine Anklage in Paris ist kein Schuldspruch, und ein Hamburger Geldwäscheurteil entscheidet nicht automatisch über die strafrechtliche Verantwortung jeder anderen beteiligten Person.",
+        "Die Vorgeschichte reicht über mehrere Länder und Jahre. Im Jahr 2020 stellte ein Pariser Richter einen Europäischen Haftbefehl gegen die beiden später in Hamburg Verurteilten aus. Deutsche Gerichte lehnten eine Auslieferung ab, weil sie den Antrag für nicht hinreichend begründet hielten. Das französische Verfahren gegen ihren Vater soll nach dem Bericht in einem überlasteten Justizsystem ins Stocken geraten sein. Im März 2025 kehrte der damals 84 Jahre alte Vater nach fünfzehn Monaten Untersuchungshaft in Paris nach Hamburg zurück, nachdem das französische Strafverfahren zusammengebrochen war. Auch das ist keine Verurteilung. Es ist ein Verfahrensverlauf, der zeigt, wie schwierig grenzüberschreitende Antiquitätenfälle sein können, wenn Beweise, Zuständigkeiten, Haftfragen und unterschiedliche Rechtsordnungen aufeinandertreffen.",
+        "Besonders aufschlussreich sind die finanziellen Details, die The Art Newspaper aus dem Urteil und aus einem Bericht der Hamburger Staatsanwaltschaft zitiert. Im Jahr 2017 soll eine der verurteilten Personen 6,4 Millionen Euro aus dem Verkauf der Tutanchamun-Stele erhalten haben, die insgesamt 8,5 Millionen Euro einbrachte. Die andere Person soll den größten Teil der Einnahmen aus dem Geschäft erhalten haben. Im Jahr 2014 stellte sie dem Louvre Abu Dhabi 4,5 Millionen Euro für die Särge der Prinzessin und ein Fayum-Porträt in Rechnung und stellte die Stücke als Geschenke ihrer Großeltern dar. Nach Abzug der Provisionen der Vermittler gingen 3,8 Millionen Euro auf ihre Konten bei einer Volksbank in Hamburg. Ähnlich soll es 2018 beim kolossalen Marmorkopf der Kleopatra gewesen sein, der für die Rekordsumme von 35 Millionen Euro an den Louvre Abu Dhabi verkauft wurde. Der Anteil dieser Person betrug nach dem Bericht 23,5 Millionen Euro.",
+        "Solche Angaben machen den Fall für Dich als Leserin oder Leser greifbar, weil sie zeigen, wie Provenienzgeschichten und Zahlungsströme zusammenwirken. Eine Herkunftsangabe ist im Antiquitätenhandel nicht nur eine nette Erzählung für den Katalog. Sie entscheidet darüber, ob ein Objekt legal ausgeführt wurde, ob ein Museum es guten Gewissens erwerben kann und ob ein späterer Verkauf überhaupt rechtmäßig möglich ist. Wenn ein Stück als Familiengeschenk dargestellt wird, obwohl es in Wahrheit aus einer Plünderung stammen soll, dann ist das nicht nur ein moralischer Makel. Es kann der Punkt sein, an dem aus einem Kunstgeschäft ein Fall für Staatsanwaltschaften, Zollbehörden und Gerichte wird.",
+        "Der Bericht nennt weitere Sicherstellungen, die das Ausmaß der Ermittlungen verdeutlichen. Das Inventar der Familie von rund 200 Antiquitäten wurde später nach Antwerpen gebracht und dort im Juni 2021 beschlagnahmt. Die Artefakte waren nach Polizeiangaben auf den Namen einer der verurteilten Personen registriert. Im Jahr 2020 beschlagnahmten deutsche Behörden 4,6 Millionen Euro von Dutzenden Konten bei sechs Banken sowie Immobilien im Wert von 16,5 Millionen Euro. In einer Villa in Hamburg fanden Ermittler Dutzende Antiquitäten, rund 200 antike Goldmünzen im Wert von 400.000 Euro und eine Sammlung von Luxusuhren. Diese Zahlen stammen aus der Berichterstattung über Ermittlungs- und Gerichtsunterlagen. Sie zeigen, warum der Fall weit über einzelne Museumsankäufe hinausreicht und warum Vermögensabschöpfung in solchen Verfahren eine so große Rolle spielt.",
+        "Damit bist Du bei der rechtlichen Einordnung, die diesen Fall über den Kunstmarkt hinaus interessant macht. Das Hamburger Urteil betrifft Geldwäsche nach § 261 Strafgesetzbuch. Diese Vorschrift erfasst es unter anderem, wenn jemand einen Gegenstand, der aus einer rechtswidrigen Tat stammt, verbirgt, seine Herkunft verschleiert, ihn für sich oder einen Dritten erwirbt, besitzt oder verwendet oder die Ermittlung seiner Herkunft, seine Auffindung, seine Einziehung oder Sicherstellung vereitelt oder gefährdet. Seit der Reform des Geldwäschetatbestands ist grundsätzlich jede rechtswidrige Vortat geeignet, sodass der Tatbestand weiter reicht als früher, als nur bestimmte Katalogtaten zählten. Für den Antiquitätenhandel bedeutet das, dass nicht nur der ursprüngliche Diebstahl oder die illegale Ausgrabung strafrechtlich relevant ist. Auch der spätere Umgang mit dem Objekt und mit den Verkaufserlösen kann eigenständig strafbar sein, wenn die Herkunft aus einer rechtswidrigen Tat bekannt ist oder die gesetzlichen Voraussetzungen im Übrigen erfüllt sind.",
+        "Die Einziehung der 32 Millionen Euro folgt der Logik der §§ 73 ff. Strafgesetzbuch. Das Gericht ordnet die Einziehung dessen an, was der Täter oder Teilnehmer durch eine rechtswidrige Tat oder für sie erlangt hat. Vereinfacht gesagt soll sich Straftatbegehung nicht lohnen. Wenn Verkaufserlöse aus Geldwäschegeschäften stammen, kann das Gericht den Wert dieser Erlöse einziehen, auch wenn das ursprüngliche Geld längst ausgegeben, investiert oder auf andere Konten verschoben wurde. Deshalb kann eine Einziehungsentscheidung sehr viel höher ausfallen als die Geldstrafe. Die Geldstrafe bestraft die Schuld der verurteilten Person. Die Einziehung nimmt den wirtschaftlichen Vorteil. In Hamburg standen mehr als 120.000 Euro Geldstrafen neben 32 Millionen Euro Einziehung, und genau dieses Verhältnis zeigt Dir, worauf der Staat in solchen Fällen besonders zielt.",
+        "Daneben steht das Kulturgutschutzgesetz, kurz KGSG. Es regelt unter anderem die Einfuhr, Ausfuhr und das Inverkehrbringen von Kulturgut und enthält Sorgfaltspflichten für den gewerblichen Handel. Wer gewerblich mit Kulturgut handelt, muss die Herkunft prüfen, Unterlagen einsehen und Aufzeichnungen führen, damit nachvollziehbar bleibt, woher ein Objekt stammt und ob es rechtmäßig ausgeführt wurde. Für archäologisches Kulturgut gelten besonders strenge Anforderungen, weil bei Grabungsfunden die Gefahr illegaler Ausgrabung und Ausfuhr besonders groß ist. Das KGSG ist damit kein bloßes Museumsgesetz. Es ist ein Marktgesetz, das Händlerinnen und Händler, Auktionshäuser und andere gewerbliche Akteure in die Pflicht nimmt und Verstöße mit Bußgeldern und in bestimmten Fällen mit Strafe belegt.",
+        "Hinzu kommt das Geldwäschegesetz, kurz GwG. Es verpflichtet bestimmte Unternehmen und Berufsgruppen, ihre Kundinnen und Kunden zu identifizieren, wirtschaftlich Berechtigte zu klären, Geschäftsbeziehungen zu überwachen und Verdachtsfälle an die Financial Intelligence Unit zu melden. Auch der Kunsthandel ist in dieses System einbezogen, weil hochpreisige, leicht transportierbare und schwer bewertbare Objekte ein bekanntes Risiko für Geldwäsche darstellen können. Die Meldepflicht bei Verdacht ergibt sich aus § 43 GwG. Für Dich ist dabei wichtig, dass Compliance im Kunstmarkt nicht nur aus einem Ausweis und einer Rechnung besteht. Sie bedeutet, Provenienz, Verkäufer, Zahlungswege, Preisplausibilität und die Geschichte des Objekts zusammen zu prüfen und bei Auffälligkeiten nicht einfach weiter zu verkaufen.",
+        "Schließlich hilft ein Blick ins Bürgerliche Gesetzbuch, weil viele Menschen beim Kauf eines Antiquitätenstücks zuerst an Eigentum denken. Nach § 929 BGB wird Eigentum an einer beweglichen Sache grundsätzlich durch Einigung und Übergabe übertragen. § 932 BGB erlaubt unter bestimmten Voraussetzungen einen gutgläubigen Erwerb von einer Person, die gar nicht Eigentümerin oder Eigentümer ist. Diese Möglichkeit endet aber nach § 935 BGB, wenn die Sache dem Eigentümer gestohlen wurde, verloren gegangen oder sonst abhandengekommen ist. An gestohlenen Sachen ist ein gutgläubiger Erwerb grundsätzlich ausgeschlossen. Für geplünderte Antiquitäten ist das eine entscheidende Linie. Selbst ein hoher Preis, eine schöne Rechnung und ein bekannter Händlername heilen nicht automatisch einen fehlenden Titel, wenn das Objekt zuvor gestohlen oder unrechtmäßig entzogen wurde. Im internationalen Handel kommen zusätzlich ausländisches Recht, Ausfuhrverbote des Herkunftslandes und Rückgabeansprüche hinzu, sodass ein Kauf in Deutschland niemals isoliert betrachtet werden sollte.",
+        "Genau an dieser Stelle berühren sich Recht und Sammlerethik. Ein Objekt kann ästhetisch überwältigend sein und trotzdem eine Geschichte haben, die seinen Besitz in Frage stellt. Eine Stele mit dem Namen Tutanchamuns oder ein Kopf der Kleopatra ist nicht nur ein Kunstwerk. Sie ist Zeugnis einer Kultur, deren Denkmäler über Jahrhunderte ausgegraben, verkauft, verschenkt, gestohlen und in alle Welt verstreut wurden. Ägypten fordert seit Langem die Rückgabe bedeutender Stücke, und Museen in Europa und den Vereinigten Staaten stehen unter wachsendem Druck, ihre Bestände und Erwerbungen transparent zu prüfen. Das Hamburger Urteil entscheidet nicht über jede dieser Fragen. Es zeigt aber, dass europäische Gerichte bereit sind, die finanziellen Folgen solcher Geschäfte sehr ernst zu nehmen.",
+        "Für Sammlerinnen und Sammler, Händlerinnen und Händler und auch für Dich als interessierte Leserin oder interessierten Leser bleibt deshalb eine praktische Lehre. Provenienz ist kein Beiwerk. Sie ist die Lebensgeschichte eines Objekts und zugleich sein rechtliches Fundament. Du solltest bei bedeutenden Antiquitäten immer nach Ausfuhrgenehmigungen, alten Sammlungsnachweisen, Auktionskatalogen, Fotografien, Restaurierungsberichten und lückenlosen Eigentumsketten fragen. Je älter und bedeutender ein Stück ist, desto weniger genügt eine mündliche Erzählung. Eine Herkunft wie ein Geschenk der Großeltern kann stimmen, aber sie muss belegt werden können, wenn Millionenbeträge und Kulturgut von Weltrang im Spiel sind. Wo Unterlagen fehlen, Lücken unerklärt bleiben oder der Preis nicht zur Geschichte passt, ist Vorsicht keine Unhöflichkeit. Sie ist die Grundlage verantwortungsvollen Sammelns.",
+        "Der Hamburger Fall ist damit mehr als eine Kriminalgeschichte aus dem Kunstmarkt. Er verbindet ägyptische Archäologie, europäische Händlernetzwerke, amerikanische Ermittlungen, französische Verfahren, deutsche Strafjustiz und die Ankaufspraxis großer Museen. Er zeigt, wie lange solche Verfahren dauern können und wie viele Jahre zwischen einer Beschlagnahme in New York und einem Urteil in Hamburg liegen. Und er erinnert Dich daran, dass hinter jedem glänzenden Objekt eine Frage steht, die man nicht wegpolieren kann. Sie lautet nicht nur, ob ein Stück schön ist. Sie lautet auch, woher es kommt, wem es gehört und ob der Weg, auf dem es zu uns gelangt ist, vor Recht und Geschichte bestehen kann."
+      ],
+      "source": "The Art Newspaper, Bericht vom 31. August 2026 zum Hamburger Urteil vom 24. August 2026, theartnewspaper.com.",
+      "credits": "Kollage selbst erstellt.",
+      "hashtags": [
+        "#Kunstkriminalität",
+        "#Provenienz",
+        "#Geldwäsche",
+        "#Kulturgutschutz",
+        "#Antiquitäten",
+        "#FinancialCrime",
+        "#Hamburg",
+        "#UnderstatementLuxury",
+        "#BothyAndBjork"
+      ]
+    },
+    {
+      "slug": "akte-01-ferrari",
+      "category": "akten",
+      "kicker": "akte 01 / veröffentlicht",
+      "date": "2026-12-12",
+      "title": "ein modellauto kann ein kunstwerk verletzen",
+      "seoTitle": "Ein Modellauto kann ein Kunstwerk verletzen — Ferrari 250 GTO, Urheberrecht und Designrecht, Urteil Mailand",
+      "teaser": "mailand, der ferrari 250 gto und die frage, wann eine autoform urheberrechtlich geschützt ist.",
+      "image": "assets/kollage-ferrari-urteil.jpg",
+      "imageAlt": "Bothy & Björk Akte 01, Ferrari-Urteil Mailand: Papierkollage mit großem rotem Ferrari 250 GTO Designklassiker, Richterhammer und winziger Figur — Urheberrecht und Designrecht",
+      "caption": "kollage ferrari 250 gto, mailand",
+      "body": [
+        "Ein Modellauto kann ein Kunstwerk verletzen. In Mailand ging es genau darum. Ein Hersteller hatte Ferrari-Reproduktionen weiter verkauft, nachdem seine Lizenz ausgelaufen und auch die Frist zum Abverkauf der Restbestände vorbei war. Ferrari klagte und berief sich darauf, dass die Formen seiner Autos urheberrechtlich geschützt seien.",
+        "Das Berufungsgericht erkannte Urheberrechtsschutz für den 250 GTO, den Testarossa, den 250 GT SWB und den California Spyder an. Bei den Rennwagen 500 F2, Dino 156 F1 und 312 P dagegen nicht, weil sich nicht belegen ließ, dass ihre Form über Technik und Aerodynamik hinaus frei gestaltet war.",
+        "In Italien verlangt Artikel 2 Nummer 10 des Urheberrechtsgesetzes schöpferischen Charakter und künstlerischen Wert. Der Europäische Gerichtshof hat in Cofemel und Mio und Konektra klargestellt, dass Museum und Anerkennung Originalität nur bestätigen, nicht ersetzen. In Deutschland schützt § 2 UrhG auch Werke der angewandten Kunst, daneben steht das eingetragene Design."
+      ],
+      "source": "Canella Camaiora, Analyse zum Urteil des Berufungsgerichts Mailand Nr. 2051/2026 vom 30. Juni 2026.",
+      "credits": "Referenzmotiv Ferrari 250 GTO 1962 über m4carbine.net und WallpaperFlare, Kollage selbst erstellt.",
+      "hashtags": [
+        "#Urheberrecht",
+        "#Designrecht",
+        "#Kunstrecht",
+        "#Ferrari250GTO",
+        "#Designklassiker",
+        "#Provenienz",
+        "#UnderstatementLuxury",
+        "#BothyAndBjork"
+      ]
+    }
+  ],
+  "products": [],
+  "pages": {
+    "objekte": {
+      "title": "objekte",
+      "lede": "hier werden später eigens erworbene, kuratierte sammlerstücke verkauft — objekte mit historie und geprüfter echtheit, die einen neuen besitzer suchen. jedes stück bekommt hier seine eigene kachel und seine eigene seite, mit seiner geschichte und mit dem beleg, dass sie stimmt.",
+      "emptyTitle": "noch keine objekte eingestellt",
+      "emptyText": "aktuell steht nichts zum verkauf. sobald das erste stück bereit ist, erscheint es hier als kachel mit bild, teaser und quicklink zu seiner seite."
+    },
+    "bothy": {
+      "title": "bothy",
+      "lede": "später: ein haus in schweden. das langfristige ziel von bothy & björk ist ein kleines heritage retreat — die bothy kommt erst, wenn es etwas zu vermieten gibt. bis dahin bleibt sie ein teaser, und dieser bereich wächst als kachel-struktur mit: jedes haus, jede etappe bekommt später eine eigene seite.",
+      "image": "assets/kollage-bothy-bjork-start.jpg",
+      "imageAlt": "Bothy & Björk: Papierkollage mit schottischer Bothy, Birke und Designklassiker",
+      "caption": "bothy & björk / startkollage",
+      "credits": "Kollage selbst erstellt.",
+      "emptyTitle": "noch kein haus, noch keine vermietung",
+      "emptyText": "schutz und licht, schottland und skandinavien — mehr gibt es hier, sobald es wirklich etwas zu zeigen gibt."
+    },
+    "impressum": {
+      "title": "impressum",
+      "blocks": [
+        {
+          "h": "angaben gemäß § 5 ddg",
+          "address": [
+            "Laurens Hammermeister",
+            "Deepenbrookkamp 1",
+            "22523 Hamburg"
+          ],
+          "p": [
+            "e-mail: hej@bothyandbjork.com"
+          ]
+        },
+        {
+          "h": "verantwortlich für den inhalt",
+          "p": [
+            "verantwortlich für den inhalt dieser seite gemäß § 18 abs. 2 mstv ist Laurens Hammermeister, Deepenbrookkamp 1, 22523 Hamburg."
+          ]
+        },
+        {
+          "h": "hinweis",
+          "p": [
+            "die beiträge auf dieser seite dienen der information und einordnung. sie sind keine rechtsberatung und ersetzen keine beratung im einzelfall."
+          ]
+        }
+      ]
+    },
+    "datenschutz": {
+      "title": "datenschutz",
+      "blocks": [
+        {
+          "h": "verantwortlicher",
+          "address": [
+            "Laurens Hammermeister",
+            "Deepenbrookkamp 1",
+            "22523 Hamburg"
+          ],
+          "p": [
+            "e-mail: hej@bothyandbjork.com"
+          ]
+        },
+        {
+          "h": "das kurze vorweg",
+          "p": [
+            "diese seite ist eine statische webseite. sie setzt keine cookies, nutzt kein tracking und keine analyse-tools und enthält keine kontaktformulare. personenbezogene daten fallen nur an, soweit sie für den technischen betrieb der seite nötig sind oder du mir selbst eine e-mail schreibst."
+          ]
+        },
+        {
+          "h": "hosting",
+          "p": [
+            "diese seite wird über GitHub Pages gehostet (GitHub, Inc., USA). beim aufruf der seite verarbeitet GitHub technisch notwendige zugriffsdaten in server-logfiles, etwa ip-adresse, datum und uhrzeit des zugriffs, aufgerufene seite und browsertyp. das ist für den sicheren betrieb der seite erforderlich (art. 6 abs. 1 lit. f dsgvo). auf diese verarbeitung habe ich keinen einfluss; es gelten ergänzend die datenschutzbestimmungen von GitHub."
+          ]
+        },
+        {
+          "h": "schriftart",
+          "p": [
+            "diese seite lädt keine externen schriftarten. verwendet wird die monospace-schrift deines geräts, es werden dafür keine daten an dritte übermittelt."
+          ]
+        },
+        {
+          "h": "kontakt per e-mail",
+          "p": [
+            "wenn du mir eine e-mail schreibst, verarbeite ich deine angaben aus der nachricht, um deine anfrage zu bearbeiten und zu beantworten. rechtsgrundlage ist art. 6 abs. 1 lit. b dsgvo, soweit deine anfrage auf einen vertrag oder vorvertragliche maßnahmen zielt, andernfalls art. 6 abs. 1 lit. f dsgvo. ich lösche die nachricht, sobald sie für den zweck nicht mehr benötigt wird und keine gesetzlichen aufbewahrungspflichten entgegenstehen."
+          ]
+        },
+        {
+          "h": "deine rechte",
+          "p": [
+            "dir stehen die rechte auf auskunft (art. 15 dsgvo), berichtigung (art. 16 dsgvo), löschung (art. 17 dsgvo), einschränkung der verarbeitung (art. 18 dsgvo) und datenübertragbarkeit (art. 20 dsgvo) zu. einer verarbeitung auf grundlage von art. 6 abs. 1 lit. f dsgvo kannst du aus gründen, die sich aus deiner besonderen situation ergeben, widersprechen (art. 21 dsgvo). wende dich dafür einfach per e-mail an mich.",
+            "außerdem hast du das recht, dich bei einer datenschutz-aufsichtsbehörde zu beschweren, etwa beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit."
+          ]
+        }
+      ],
+      "stand": "stand: dezember 2026"
+    }
+  }
+}
