@@ -170,6 +170,7 @@ footer .caps{color:var(--ink)}
       <a href="#akten">akten</a>
       <a href="#objekte">objekte</a>
       <a href="#bothy">bothy</a>
+      <a href="#newsletter">newsletter</a>
     </nav>
   </header>
 
@@ -186,6 +187,7 @@ footer .caps{color:var(--ink)}
       <a href="#akten">akten</a>
       <a href="#objekte">objekte</a>
       <a href="#bothy">bothy</a>
+      <a href="#newsletter">newsletter</a>
       <a href="#impressum">impressum</a>
       <a href="#datenschutz">datenschutz</a>
     </span>
@@ -433,6 +435,13 @@ footer .caps{color:var(--ink)}
     } else if (hash === "objekte" || hash === "bothy"){
       app.innerHTML = categoryPage(hash);
       setMeta(hash + " — Bothy & Björk", (DATA.pages[hash] || {}).lede || DATA.site.description, null, "https://bothyandbjork.com/#" + hash);
+    } else if (hash === "newsletter"){
+      var nl = DATA.pages.newsletter || {};
+      app.innerHTML = '<div class="subpage"><a class="back-link" href="#start">← zurück zur startseite</a>' +
+        '<h1>newsletter</h1><p class="lede">' + esc(nl.lede || "") + '</p>' +
+        '<p style="margin-top:36px"><a href="' + esc(DATA.site.newsletterUrl || "#") + '" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid var(--ink);text-decoration:none">/ zum newsletter anmelden →</a></p>' +
+        '<p class="state" style="margin-top:20px">anmeldung im double-opt-in-verfahren, abmeldung jederzeit mit einem klick. hinweise in der <a href="#datenschutz">datenschutzerklärung</a>.</p></div>';
+      setMeta("Newsletter — Bothy & Björk", nl.lede || DATA.site.description, null, "https://bothyandbjork.com/#newsletter");
     } else if (hash === "impressum" || hash === "datenschutz"){
       app.innerHTML = legalPage(hash);
       setMeta(hash + " — Bothy & Björk", DATA.site.description, null, "https://bothyandbjork.com/#" + hash);
