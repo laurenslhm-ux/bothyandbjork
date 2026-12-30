@@ -1,225 +1,308 @@
 {
- "_hinweis": "Neue Beiträge in posts[], neue Produkte in products[] eintragen. Anleitung in README.md. Slug = URL hinter #, z. B. #akte-03-... . Reihenfolge = Anzeigereihenfolge (neueste oben eintragen).",
- "site": {
-  "name": "Bothy & Björk",
-  "place": "Hamburg, DE",
-  "title": "Bothy & Björk — Akten, Objekte, Bothy | Understatement Luxury, Kunstrecht & Provenienz",
-  "description": "Bothy & Björk ist ein Journal über Understatement Luxury und Understatement-Konsum: Akten zu Kunstrecht, Provenienz, Financial Crime und Sanktionen, kuratierte Sammlerstücke und ein Haus in Schweden.",
-  "heroTitle": "akten / objekte / bothy",
-  "heroLede": "bothy & björk ist ein journal über understatement luxury und understatement-konsum: akten mit legal-bezug, kuratierte objekte und ein haus in schweden — dinge, die bleiben, und die geschichten, die stimmen müssen, damit sie es dürfen.",
-  "manifest": {
-   "statement": "understatement luxury — die wahren werte der qualität und des lebens schätzen.",
-   "paragraphs": [
-    "kein logo, kein gold, keine inszenierung. stattdessen holz, leinen, antiquitäten und designklassiker, die mit den jahren besser werden statt schlechter. weniger kaufen, besser behalten — das ist understatement-konsum.",
-    "der name ist das programm: die bothy ist die schottische schutzhütte — einfach, offen, für jeden da, der sie braucht. björk ist schwedisch für birke. schottland und skandinavien, schutz und licht.",
-    "und weil echte qualität keine behauptung braucht, sondern eine geschichte, die stimmt, gehört hier beides zusammen: objekte und die bothy auf der einen seite — akten mit legal-bezug auf der anderen. woher ein stück kommt, wem es gehört hat und ob das alles so wahr ist, wie es erzählt wird: das wird hier auf konkrete gesetze gestützt und fachlich aufgerollt. keine rechtsberatung."
-   ]
+  "_hinweis": "Neue Beiträge in posts[], neue Produkte in products[] eintragen. Anleitung in README.md. Slug = URL hinter #, z. B. #akte-03-... . Reihenfolge = Anzeigereihenfolge (neueste oben eintragen).",
+  "site": {
+    "name": "Bothy & Björk",
+    "place": "Hamburg, DE",
+    "title": "Bothy & Björk — Lampen & Objekte aus Fundmaterial | Akten, Objekte, Bothy",
+    "description": "Bothy & Björk baut Lampen und Objekte aus Fundmaterial: antike Krüge, Kapitelle, Altholz und Flussstein werden von Hand zu Unikaten. Dazu Akten zu Kunstrecht, Provenienz und Financial Crime — und ein Haus in Schweden.",
+    "heroTitle": "objekte / akten / bothy",
+    "heroLede": "bothy & björk baut lampen und objekte aus fundmaterial — antike krüge, kapitelle, altholz, flussstein. von hand gemacht, jedes stück ein unikat, das still hält, was andere nur versprechen. dazu akten mit legal-bezug und ein haus in schweden: dinge, die bleiben, und die geschichten, die stimmen müssen, damit sie es dürfen.",
+    "manifest": {
+      "statement": "understatement luxury — gebaut aus dem, was die zeit übrig ließ.",
+      "paragraphs": [
+        "kein logo, kein gold, keine inszenierung. stattdessen dinge, die es schon gab: ein krug aus anatolien, ein kapitell, ein balken aus einem alten haus. wir bauen daraus lampen und objekte, die mit den jahren besser werden statt schlechter. weniger kaufen, besser behalten — und das beste selbst machen.",
+        "der name ist das programm: die bothy ist die schottische schutzhütte — einfach, offen, für jeden da, der sie braucht. björk ist schwedisch für birke. schottland und skandinavien, schutz und licht.",
+        "und weil echte qualität keine behauptung braucht, sondern eine geschichte, die stimmt, gehört hier beides zusammen: objekte und die bothy auf der einen seite — akten mit legal-bezug auf der anderen. woher ein stück kommt, wem es gehört hat und ob das alles so wahr ist, wie es erzählt wird: das wird hier auf konkrete gesetze gestützt und fachlich aufgerollt. keine rechtsberatung."
+      ]
+    },
+    "email": "hej@bothyandbjork.com",
+    "newsletterUrl": "https://34896999.sibforms.com/serve/MUIFAE8_tOz3rVxR7zjmC8XUYuUrTamuOFxRlqrVxVadlvbQMcZx_ceaTnMLEXkOXHX-CP-YD8WXiccbk6SCznjbbC652iM8gtbBJ4PlUXeN0rchKMFJwiG2Hra1XgTz4A_9NS6UR3VVLE7y9aqUr7wMbHCdtYtESgpCa9O-H3Bb9SgEoR_e-vl78OLSNE2gPccg0H8mnNJEHyESxg=="
   },
-  "email": "hej@bothyandbjork.com",
-  "newsletterUrl": "https://34896999.sibforms.com/serve/MUIFAE8_tOz3rVxR7zjmC8XUYuUrTamuOFxRlqrVxVadlvbQMcZx_ceaTnMLEXkOXHX-CP-YD8WXiccbk6SCznjbbC652iM8gtbBJ4PlUXeN0rchKMFJwiG2Hra1XgTz4A_9NS6UR3VVLE7y9aqUr7wMbHCdtYtESgpCa9O-H3Bb9SgEoR_e-vl78OLSNE2gPccg0H8mnNJEHyESxg=="
- },
- "posts": [
-  {
-   "slug": "akte-03-beltracchi-titanweiss",
-   "category": "akten",
-   "kicker": "akte 03 / veröffentlicht",
-   "date": "2026-12-20",
-   "title": "der fälscher, der eine sammlung erfand",
-   "seoTitle": "Der Fälscher, der eine Sammlung erfand — Wolfgang Beltracchi, die Sammlung Jägers und das Titanweiß",
-   "teaser": "ein rotes bild mit pferden, ein erfundenes familienfoto und eine tube weiß, die es 1914 noch gar nicht gab.",
-   "image": "assets/kollage-akte-03-beltracchi.svg",
-   "imageAlt": "Bothy & Björk Akte 03, Beltracchi: Kollage mit André Derains „Charing Cross Bridge\" (1906, gemeinfrei) auf Papier, dazu der Vermerk, dass Beltracchi für zwei Fälschungen unter Derains Namen verurteilt wurde — Kunstfälschung, Provenienz und die erfundene Sammlung Jägers",
-   "caption": "kollage: andré derain, charing cross bridge, 1906 (gemeinfrei) — ein echter, von einem der künstler, unter deren namen beltracchi fälschte",
-   "body": [
-    "im november 2006 wurde in köln ein bild versteigert, das es eigentlich gar nicht geben durfte. es hieß rotes bild mit pferden, es sollte 1914 von heinrich campendonk gemalt worden sein, einem maler des blauen reiter, und es kam, so stand es im katalog, aus einer alten, fast vergessenen sammlung. eine firma aus malta zahlte dafür 2,88 millionen euro, ein rekordpreis für campendonk. die experten waren zufrieden, das auktionshaus war zufrieden, der käufer war zufrieden. nur eine person wusste, dass an diesem abend etwas nicht stimmte, und das war der mann, der das bild selbst gemalt hatte: wolfgang beltracchi, geboren 1951 in höxter, ein maler, dessen eigene bilder kaum jemand kaufen wollte, der aber fremde bilder malen konnte wie kaum ein zweiter.",
-    "das eigentlich kluge an seinem plan war, dass er gar nicht kopierte. wer ein bekanntes bild kopiert, liefert immer einen vergleich mit, und irgendwann steht jemand vor beiden werken und sieht den unterschied. beltracchi machte es umgekehrt. er suchte in den werkverzeichnissen großer maler nach lücken, nach titeln ohne foto, nach arbeiten, die als verschollen galten oder von denen niemand wusste, wie sie aussahen. dann malte er genau diese bilder, neu, in der sprache des jeweiligen künstlers, mit seinen farben, seinen formen, seiner handschrift, nur eben jahrzehnte später und in seinem eigenen atelier. so entstanden werke von max ernst, von heinrich campendonk, von fernand léger, von kees van dongen, von andré derain und von max pechstein, die nie ein atelier dieser maler gesehen hatten, aber in jede lücke passten, die die kunstgeschichte offen gelassen hatte.",
-    "ein gutes bild allein verkauft sich aber noch nicht für millionen. im kunstmarkt kauft man nie nur leinwand und farbe, man kauft eine geschichte, die zum bild passt und die man prüfen kann, ohne sie je ganz prüfen zu können. diese geschichte erfanden wolfgang und seine frau helene beltracchi gleich mit, und sie war besser gemalt als manches bild. sie hieß sammlung jägers. werner jägers, helenes großvater, ein kölner kaufmann, sollte in den zwanziger und dreißiger jahren befreundet gewesen sein mit alfred flechtheim, dem großen jüdischen galeristen, der moderne kunst in deutschland bekannt gemacht hatte, lange bevor sie teuer wurde. als flechtheim 1933 vor den nationalsozialisten fliehen musste, so ging die erzählung weiter, habe er jägers noch schnell einen stapel wichtiger werke für wenig geld überlassen. die bilder seien danach versteckt worden, durch den krieg gekommen und in der familie geblieben, bis helene sie erbte und nun, stück für stück, verkaufen wollte.",
-    "man muss kurz stehen bleiben und sich ansehen, warum diese geschichte so gut funktionierte. sie erklärte alles, was sonst fragen aufgeworfen hätte. warum gab es keine alten fotos der bilder? weil sie versteckt waren. warum tauchten sie in keinem katalog und in keiner ausstellung auf? weil sie seit den dreißiger jahren kein tageslicht gesehen hatten. warum verkaufte eine familie so große werke über auktionshäuser und händler, statt sie einem museum zu geben? weil erben eben manchmal lieber geld sehen als eine leihgabe. die geschichte nutzte eine echte dunkle stelle der geschichte, die verfolgung und flucht flechtheims, als schutzschild. wer an ihr zweifelte, zweifelte gefühlt auch an einem schicksal, und das tut in einem verkaufsgespräch niemand gern. genau darin lag ihre stärke und, wenn man es nüchtern sagen will, auch ihre besondere hässlichkeit.",
-    "damit die geschichte nicht nur erzählt, sondern auch gezeigt werden konnte, bauten die beltracchis beweise, die man anfassen konnte. auf die rückseiten der bilder und auf die keilrahmen klebten sie alte galerieetiketten der galerie flechtheim, mit einer karikatur des galeristen, künstlich gealtert, damit das papier nach jahrzehnten aussah. die leinwände und rahmen selbst kauften sie alt, auf flohmärkten und bei kleinen auktionen, sodass holz, nägel und rückseiten echt alt waren, auch wenn das bild darauf jung war. und dann gab es ein foto, das fast alles trug. ein schwarzweißbild, unscharf und ein wenig überbelichtet, aufgenommen mit einer alten kamera auf altem fotopapier. darauf sitzt eine frau in kleidung aus einer anderen zeit, mit perlenkette, ruhig und stolz, und hinter ihr, groß und selbstverständlich, im saal hing bild an bild aus genau dieser sammlung. die frau sollte josefine jägers sein, helenes großmutter. in wirklichkeit war es helene selbst, verkleidet als ihre eigene großmutter, fotografiert von ihrem mann, umgeben von seinen eigenen fälschungen. ein erfundenes familienfoto als geburtsurkunde für erfundene bilder, man muss die dreistigkeit fast bewundern, bevor man sie verurteilt.",
-    "verkauft wurde nicht im dunkeln und nicht an zwielichtige gestalten, sondern mitten im hellen licht des marktes, über bekannte auktionshäuser und händler, in köln, in london, in paris. das war kein fehler, das war das system. ein werk, das einmal durch ein großes haus gegangen war, bekam mit jedem verkauf mehr gewicht. stand es erst in einem katalog, wurde es im nächsten katalog zitiert. bestätigte ein bekannter experte ein bild, wurde sein name zum argument für das nächste. so bestätigte werner spies, einer der wichtigsten kenner von max ernst und lange direktor am centre pompidou in paris, mehrere werke als echt, die in wahrheit von beltracchi stammten, darunter einen angeblichen ernst mit dem titel la forêt. ein solches urteil ist im markt fast so viel wert wie das bild selbst, denn die meisten käufer kaufen nicht mit den augen allein, sie kaufen mit dem vertrauen, dass schon jemand genauer hingesehen hat als sie. beltracchi malte also nicht nur bilder und geschichten, er malte sich, schritt für schritt, auch das vertrauen des marktes gleich mit.",
-    "warum hat über so lange zeit niemand laut widersprochen? ein teil der antwort ist einfach und ein wenig peinlich für alle beteiligten. der markt für moderne kunst boomte, neue, bisher unbekannte werke bekannter maler waren genau das, was alle suchten, und wer einen solchen fund als erster anbieten konnte, verdiente gut daran. zweifel bremsen ein geschäft, begeisterung beschleunigt es. dazu kam, dass die lücken in den werkverzeichnissen echt waren. viele arbeiten aus der zeit vor dem zweiten weltkrieg sind verloren, zerstört oder nie fotografiert worden. ein neu auftauchendes bild war also kein wunder, sondern genau die art von glücksfall, von der händler und sammler träumen. und wer wollte schon derjenige sein, der einen echten campendonk oder einen echten ernst für falsch erklärt und sich damit vor der ganzen branche blamiert? so sahen viele hin, aber kaum jemand sah lange genug hin, um die einfachen fragen zu stellen. werner jägers zum beispiel war in den frühen dreißiger jahren noch ein jugendlicher, also viel zu jung, um mit flechtheim befreundet gewesen zu sein und eine große sammlung aufzubauen. auch seine biografie passte schlecht zu der erzählung von der engen freundschaft mit einem jüdischen galeristen. diese widersprüche lagen nicht in einem tresor, sie lagen offen da. sie wurden nur erst gelesen, als es schon zu spät war.",
-    "das ende kam dann nicht durch ein geschultes auge, nicht durch einen mutigen experten und auch nicht durch einen hinweis aus dem markt. es kam aus einem labor. der käufer des roten bildes mit pferden ließ das werk untersuchen, und der farbspezialist nicholas eastaugh in london fand in der farbe titanweiß. das klingt harmlos, ist es aber nicht. titanweiß wurde als farbe für künstler erst nach 1914 üblich und war zu der zeit, in der campendonk das bild gemalt haben sollte, so noch nicht zu haben. ein bild aus dem jahr 1914 kann schlicht keine farbe enthalten, die es 1914 noch nicht gab. beltracchi hatte, so stellte sich später heraus, sonst sehr genau auf seine materialien geachtet und meist mit zinkweiß gearbeitet, das in die zeit passte. bei diesem bild aber war ihm eine fertige farbe dazwischen geraten, deren tube nicht verriet, was wirklich in ihr steckte. jahrzehnte voller erfundener geschichten, gefälschter etiketten und gestellter fotos wurden also nicht von einer noch besseren geschichte besiegt, sondern von einem einzigen ehrlichen bestandteil: der farbe selbst log nicht, sie war nur zu jung für ihre rolle.",
-    "von da an ging es schnell, und es ging gründlich. das rathgen-forschungslabor der staatlichen museen zu berlin untersuchte weitere verdächtige bilder aus dem umfeld der angeblichen sammlung jägers und fand auch dort farben und pigmentmischungen, die zu den angegebenen entstehungsjahren nicht passten, darunter moderne phthalocyanin-pigmente. die etiketten auf den rückseiten erwiesen sich bei genauer prüfung ebenfalls als gemacht, mit modernem klebstoff und künstlich gealtertem papier. am 27. august 2010 wurden wolfgang und helene beltracchi festgenommen. vor dem landgericht köln kam es 2011 zu einer verständigung: die angeklagten gestanden, und im gegenzug blieb der prozess auf vierzehn bilder begrenzt. das ist ein wichtiger punkt, den man sauber auseinanderhalten muss. verurteilt wurde beltracchi für vierzehn fälschungen, drei unter dem namen campendonk, fünf als max ernst, zwei als andré derain, zwei als max pechstein, je eine als fernand léger und kees van dongen. was darüber hinaus an zahlen durch bücher, filme und interviews geistert, sind zum teil seine eigenen angaben und zum teil schätzungen der ermittler. beltracchi selbst sprach später von etwa dreihundert bildern und rund fünfzig betroffenen künstlern über viele jahre hinweg. bewiesen vor gericht ist das nicht, und genau deshalb gehört es in eine akte als seine behauptung und nicht als tatsache.",
-    "das urteil fiel am 27. oktober 2011. wolfgang beltracchi bekam sechs jahre haft, helene beltracchi vier jahre, der mitangeklagte otto schulte-kellinghaus, der beim verkauf geholfen hatte, fünf jahre, und helenes schwester jeanette spurzem eine bewährungsstrafe von einem jahr und neun monaten. wolfgang beltracchi kam im januar 2015 wieder frei, nach etwas mehr als drei jahren. der käufer des roten bildes mit pferden klagte danach zivilrechtlich gegen das auktionshaus lempertz, und das landgericht köln gab ihm 2012 im kern recht: wer ein solches werk verkauft, kann sich nicht einfach darauf zurückziehen, nur vermittelt zu haben. für den markt war das fast so wichtig wie das strafurteil selbst, denn es verschob die frage von wer hat gemalt hin zu wer hat geprüft und wer haftet, wenn die prüfung nicht reicht.",
-    "was bleibt von diesem fall, wenn die schlagzeilen alt sind und die bilder längst aus den katalogen gestrichen wurden? zuerst eine einfache regel, die im alltag leicht untergeht: herkunft ist kein schmuck an einem werk, sie ist ein teil des werkes. ein bild ohne lückenlose, prüfbare geschichte ist nicht automatisch falsch, aber es ist ein anderes, schwächeres angebot als ein bild mit belegen, die auch einer zweiten und dritten prüfung standhalten. zweitens zeigt der fall, wie viel im kunstmarkt auf vertrauen läuft und wie wenig dieses vertrauen manchmal geprüft wird. ein bekannter experte, ein großes auktionshaus, ein schöner katalog, das alles fühlt sich nach sicherheit an, ist aber keine. sicherheit entsteht erst dort, wo jemand das material selbst untersuchen darf, wo zweifel willkommen sind und wo ein nein keine karriere kostet. und drittens, und das ist vielleicht der stillste punkt der ganzen geschichte: die fälschungen hängen zum teil bis heute irgendwo, unerkannt, in wohnräumen und sammlungen, als schöne bilder mit falschen namen. ihr wert steht und fällt nicht mit ihrer schönheit, sondern mit einer unterschrift, die nie die des malers war. beltracchi hat oft gesagt, er habe die bilder gemalt, die die maler selbst gern gemalt hätten. das klingt charmant, bis man sich erinnert, wer dafür bezahlt hat und wer darauf vertraut hat. malen konnte er. was ihm fehlte, war nie das talent. es war der wille, dieses talent unter dem eigenen namen klein anzufangen, statt es groß unter fremden namen zu verkaufen.",
-    "lesezeit: etwa acht minuten. hinweis: diese akte erzählt einen abgeschlossenen, gerichtlich entschiedenen fall. vorwürfe, geständnis und urteil sind im text getrennt. sie ist keine rechtsberatung für einen einzelfall.",
-    "hashtags: #kunstfälschung #beltracchi #provenienz #kunstrecht #auktion #bothyandbjörk"
-   ],
-   "source": "quellen: landgericht köln, urteil vom 27. oktober 2011, berichtet unter anderem bei bbc news und in der britannica zum fall beltracchi. stiftung preußischer kulturbesitz, rathgen-forschungslabor, pressebericht vom 10. januar 2012 zu den naturwissenschaftlichen untersuchungen im fall sammlung jägers, abrufbar über preussischer-kulturbesitz.de. projekt alfred flechtheim, seite zur sammlung jägers mit darstellung der gefälschten etiketten und der inszenierten innenraumfotos, abrufbar über alfredflechtheim.com. goethe-institut, darstellung des falls und der rolle der experten. zum verkauf des roten bildes mit pferden über lempertz im november 2006 für 2,88 millionen euro an trasteco und zur anschließenden zivilklage siehe die berichterstattung zum landgericht köln 2012. alle angaben zu einer gesamtzahl von rund dreihundert fälschungen sind als eigene angabe beltracchis gekennzeichnet und nicht gegenstand des urteils von 2011.",
-   "credits": "Kollage selbst erstellt. Gemälde: André Derain, Charing Cross Bridge, London, 1906, National Gallery of Art, Washington — gemeinfrei via Wikimedia Commons.",
-   "hashtags": [
-    "#Kunstfälschung",
-    "#Beltracchi",
-    "#Provenienz",
-    "#Kunstrecht",
-    "#Auktion",
-    "#BothyAndBjork"
-   ]
-  },
-  {
-   "slug": "akte-02-hamburger-akte",
-   "category": "akten",
-   "kicker": "akte 02 / veröffentlicht",
-   "date": "2026-12-12",
-   "title": "die hamburger akte",
-   "seoTitle": "Die Hamburger Akte: Ägyptische Antiquitäten, ein Urteil und 32 Millionen Euro",
-   "teaser": "ägyptische antiquitäten, ein urteil und 32 millionen euro einziehung — provenienz, geldwäsche und kulturgutschutz, ausführlich aufgerollt.",
-   "image": "assets/kollage-hamburger-akte.svg",
-   "imageAlt": "Bothy & Björk Akte 02, Hamburger Akte: Papierkollage mit schwarz-weißer Büste einer ägyptischen Herrscherin über der Hamburger Speicherstadt — Provenienz, Geldwäsche und Kulturgutschutz",
-   "caption": "kollage ägyptische büsten, speicherstadt hamburg",
-   "body": [
-    "eine büste der kleopatra, eine stele mit dem namen tutanchamuns, die grabausstattung einer prinzessin. am 24. august 2026 verurteilte ein hamburger strafgericht zwei kinder eines deutschen antiquitätenhändlers wegen geldwäsche, ordnete die einziehung von 32 millionen euro an und verhängte geldstrafen von mehr als 120.000 euro. die namen wurden nicht offengelegt. beide haben berufung eingelegt.",
-    "die stücke sollen an den louvre abu dhabi verkauft worden sein, ein goldener sarkophag ging an das metropolitan museum of art in new york. zusammen summieren sich die verkäufe auf rund 70 millionen euro. der kleopatra-kopf allein brachte 35 millionen, die tutanchamun-stele 8,5 millionen. in einer rechnung wurden särge und ein fayum-porträt als geschenke der großeltern dargestellt. eine solche geschichte soll helfen, die herkunft zu belegen. hier wird aus einem kunstgeschäft ein strafverfahren.",
-    "rechtlich geht es um geldwäsche nach § 261 stgb: wer ein objekt aus einer rechtswidrigen tat erwirbt, besitzt oder seine herkunft verschleiert, macht sich strafbar, auch lange nach der ursprünglichen plünderung. die einziehung nach §§ 73 ff. stgb nimmt den wirtschaftlichen vorteil, deshalb stehen 32 millionen einziehung neben gut 120.000 euro geldstrafe. dazu kommen sorgfaltspflichten aus dem kulturgutschutzgesetz und dem geldwäschegesetz, die den gewerblichen handel zur herkunftsprüfung verpflichten.",
-    "für dich als sammler bleibt eine einfache linie. nach § 935 bgb ist an gestohlenen sachen kein gutgläubiger erwerb möglich, ein hoher preis und eine schöne rechnung heilen keinen fehlenden titel. provenienz ist deshalb keine katalogpoesie, sie ist der eigentliche wert eines stücks. wer sie nicht belegen kann, kauft ein risiko, kein objekt."
-   ],
-   "source": "the art newspaper, bericht vom 31. august 2026 zum hamburger urteil vom 24. august 2026, theartnewspaper.com.",
-   "credits": "kollage selbst erstellt.",
-   "hashtags": [
-    "#kunstkriminalität",
-    "#provenienz",
-    "#geldwäsche",
-    "#kulturgutschutz",
-    "#antiquitäten",
-    "#financialcrime",
-    "#hamburg",
-    "#understatementluxury",
-    "#bothyandbjork"
-   ]
-  },
-  {
-   "slug": "akte-01-ferrari",
-   "category": "akten",
-   "kicker": "akte 01 / veröffentlicht",
-   "date": "2026-12-12",
-   "title": "ein modellauto kann ein kunstwerk verletzen",
-   "seoTitle": "Ein Modellauto kann ein Kunstwerk verletzen — Ferrari 250 GTO, Urheberrecht und Designrecht, Urteil Mailand",
-   "teaser": "mailand, der ferrari 250 gto und die frage, wann eine autoform urheberrechtlich geschützt ist.",
-   "image": "assets/kollage-ferrari-urteil.svg",
-   "imageAlt": "Bothy & Björk Akte 01, Ferrari-Urteil Mailand: Papierkollage mit großem rotem Ferrari 250 GTO Designklassiker, Richterhammer und winziger Figur — Urheberrecht und Designrecht",
-   "caption": "kollage ferrari 250 gto, mailand",
-   "body": [
-    "ein modellauto kann ein kunstwerk verletzen. in mailand ging es genau darum. ein hersteller hatte ferrari-reproduktionen weiter verkauft, nachdem seine lizenz ausgelaufen und auch die frist zum abverkauf der restbestände vorbei war. ferrari klagte und berief sich darauf, dass die formen seiner autos urheberrechtlich geschützt seien.",
-    "das berufungsgericht erkannte urheberrechtsschutz für den 250 gto, den testarossa, den 250 gt swb und den california spyder an. bei den rennwagen 500 f2, dino 156 f1 und 312 p dagegen nicht, weil sich nicht belegen ließ, dass ihre form über technik und aerodynamik hinaus frei gestaltet war. man will heute genauer wissen, was an einer form frei gewählt ist und was die technik vorgibt.",
-    "in italien verlangt artikel 2 nummer 10 des urheberrechtsgesetzes schöpferischen charakter und künstlerischen wert. der europäische gerichtshof hat in cofemel und mio und konektra klargestellt, dass museum und anerkennung originalität nur bestätigen, nicht ersetzen. in deutschland schützt § 2 urhg auch werke der angewandten kunst, daneben steht das eingetragene design."
-   ],
-   "source": "canella camaiora, analyse zum urteil des berufungsgerichts mailand nr. 2051/2026 vom 30. juni 2026.",
-   "credits": "referenzmotiv ferrari 250 gto 1962 über m4carbine.net und wallpaperflare, kollage selbst erstellt.",
-   "hashtags": [
-    "#urheberrecht",
-    "#designrecht",
-    "#kunstrecht",
-    "#ferrari250gto",
-    "#designklassiker",
-    "#provenienz",
-    "#understatementluxury",
-    "#bothyandbjork"
-   ]
-  }
- ],
- "products": [],
- "pages": {
-  "objekte": {
-   "title": "objekte",
-   "lede": "hier werden später eigens erworbene, kuratierte sammlerstücke verkauft — objekte mit historie und geprüfter echtheit, die einen neuen besitzer suchen. jedes stück bekommt hier seine eigene kachel und seine eigene seite, mit seiner geschichte und mit dem beleg, dass sie stimmt.",
-   "emptyTitle": "noch keine objekte eingestellt",
-   "emptyText": "aktuell steht nichts zum verkauf. sobald das erste stück bereit ist, erscheint es hier als kachel mit bild, teaser und quicklink zu seiner seite."
-  },
-  "bothy": {
-   "title": "bothy",
-   "lede": "später: ein haus in schweden. das langfristige ziel von bothy & björk ist ein kleines heritage retreat — die bothy kommt erst, wenn es etwas zu vermieten gibt. bis dahin bleibt sie ein teaser, und dieser bereich wächst als kachel-struktur mit: jedes haus, jede etappe bekommt später eine eigene seite.",
-   "image": "assets/kollage-bothy-bjork-start.svg",
-   "imageAlt": "Bothy & Björk: Papierkollage mit schottischer Bothy, Birke und Designklassiker",
-   "caption": "bothy & björk / startkollage",
-   "credits": "Kollage selbst erstellt.",
-   "emptyTitle": "noch kein haus, noch keine vermietung",
-   "emptyText": "schutz und licht, schottland und skandinavien — mehr gibt es hier, sobald es wirklich etwas zu zeigen gibt."
-  },
-  "impressum": {
-   "title": "impressum",
-   "blocks": [
+  "posts": [
     {
-     "h": "angaben gemäß § 5 ddg",
-     "address": [
-      "Laurens Hammermeister",
-      "Deepenbrookkamp 1",
-      "22523 Hamburg"
-     ],
-     "p": [
-      "e-mail: hej@bothyandbjork.com"
-     ]
+      "slug": "akte-03-beltracchi-titanweiss",
+      "category": "akten",
+      "kicker": "akte 03 / veröffentlicht",
+      "date": "2026-12-20",
+      "title": "der fälscher, der eine sammlung erfand",
+      "seoTitle": "Der Fälscher, der eine Sammlung erfand — Wolfgang Beltracchi, die Sammlung Jägers und das Titanweiß",
+      "teaser": "ein rotes bild mit pferden, ein erfundenes familienfoto und eine tube weiß, die es 1914 noch gar nicht gab.",
+      "image": "assets/kollage-akte-03-beltracchi.svg",
+      "imageAlt": "Bothy & Björk Akte 03, Beltracchi: Kollage mit André Derains „Charing Cross Bridge\" (1906, gemeinfrei) auf Papier, dazu der Vermerk, dass Beltracchi für zwei Fälschungen unter Derains Namen verurteilt wurde — Kunstfälschung, Provenienz und die erfundene Sammlung Jägers",
+      "caption": "kollage: andré derain, charing cross bridge, 1906 (gemeinfrei) — ein echter, von einem der künstler, unter deren namen beltracchi fälschte",
+      "body": [
+        "im november 2006 wurde in köln ein bild versteigert, das es eigentlich gar nicht geben durfte. es hieß rotes bild mit pferden, es sollte 1914 von heinrich campendonk gemalt worden sein, einem maler des blauen reiter, und es kam, so stand es im katalog, aus einer alten, fast vergessenen sammlung. eine firma aus malta zahlte dafür 2,88 millionen euro, ein rekordpreis für campendonk. die experten waren zufrieden, das auktionshaus war zufrieden, der käufer war zufrieden. nur eine person wusste, dass an diesem abend etwas nicht stimmte, und das war der mann, der das bild selbst gemalt hatte: wolfgang beltracchi, geboren 1951 in höxter, ein maler, dessen eigene bilder kaum jemand kaufen wollte, der aber fremde bilder malen konnte wie kaum ein zweiter.",
+        "das eigentlich kluge an seinem plan war, dass er gar nicht kopierte. wer ein bekanntes bild kopiert, liefert immer einen vergleich mit, und irgendwann steht jemand vor beiden werken und sieht den unterschied. beltracchi machte es umgekehrt. er suchte in den werkverzeichnissen großer maler nach lücken, nach titeln ohne foto, nach arbeiten, die als verschollen galten oder von denen niemand wusste, wie sie aussahen. dann malte er genau diese bilder, neu, in der sprache des jeweiligen künstlers, mit seinen farben, seinen formen, seiner handschrift, nur eben jahrzehnte später und in seinem eigenen atelier. so entstanden werke von max ernst, von heinrich campendonk, von fernand léger, von kees van dongen, von andré derain und von max pechstein, die nie ein atelier dieser maler gesehen hatten, aber in jede lücke passten, die die kunstgeschichte offen gelassen hatte.",
+        "ein gutes bild allein verkauft sich aber noch nicht für millionen. im kunstmarkt kauft man nie nur leinwand und farbe, man kauft eine geschichte, die zum bild passt und die man prüfen kann, ohne sie je ganz prüfen zu können. diese geschichte erfanden wolfgang und seine frau helene beltracchi gleich mit, und sie war besser gemalt als manches bild. sie hieß sammlung jägers. werner jägers, helenes großvater, ein kölner kaufmann, sollte in den zwanziger und dreißiger jahren befreundet gewesen sein mit alfred flechtheim, dem großen jüdischen galeristen, der moderne kunst in deutschland bekannt gemacht hatte, lange bevor sie teuer wurde. als flechtheim 1933 vor den nationalsozialisten fliehen musste, so ging die erzählung weiter, habe er jägers noch schnell einen stapel wichtiger werke für wenig geld überlassen. die bilder seien danach versteckt worden, durch den krieg gekommen und in der familie geblieben, bis helene sie erbte und nun, stück für stück, verkaufen wollte.",
+        "man muss kurz stehen bleiben und sich ansehen, warum diese geschichte so gut funktionierte. sie erklärte alles, was sonst fragen aufgeworfen hätte. warum gab es keine alten fotos der bilder? weil sie versteckt waren. warum tauchten sie in keinem katalog und in keiner ausstellung auf? weil sie seit den dreißiger jahren kein tageslicht gesehen hatten. warum verkaufte eine familie so große werke über auktionshäuser und händler, statt sie einem museum zu geben? weil erben eben manchmal lieber geld sehen als eine leihgabe. die geschichte nutzte eine echte dunkle stelle der geschichte, die verfolgung und flucht flechtheims, als schutzschild. wer an ihr zweifelte, zweifelte gefühlt auch an einem schicksal, und das tut in einem verkaufsgespräch niemand gern. genau darin lag ihre stärke und, wenn man es nüchtern sagen will, auch ihre besondere hässlichkeit.",
+        "damit die geschichte nicht nur erzählt, sondern auch gezeigt werden konnte, bauten die beltracchis beweise, die man anfassen konnte. auf die rückseiten der bilder und auf die keilrahmen klebten sie alte galerieetiketten der galerie flechtheim, mit einer karikatur des galeristen, künstlich gealtert, damit das papier nach jahrzehnten aussah. die leinwände und rahmen selbst kauften sie alt, auf flohmärkten und bei kleinen auktionen, sodass holz, nägel und rückseiten echt alt waren, auch wenn das bild darauf jung war. und dann gab es ein foto, das fast alles trug. ein schwarzweißbild, unscharf und ein wenig überbelichtet, aufgenommen mit einer alten kamera auf altem fotopapier. darauf sitzt eine frau in kleidung aus einer anderen zeit, mit perlenkette, ruhig und stolz, und hinter ihr, groß und selbstverständlich, im saal hing bild an bild aus genau dieser sammlung. die frau sollte josefine jägers sein, helenes großmutter. in wirklichkeit war es helene selbst, verkleidet als ihre eigene großmutter, fotografiert von ihrem mann, umgeben von seinen eigenen fälschungen. ein erfundenes familienfoto als geburtsurkunde für erfundene bilder, man muss die dreistigkeit fast bewundern, bevor man sie verurteilt.",
+        "verkauft wurde nicht im dunkeln und nicht an zwielichtige gestalten, sondern mitten im hellen licht des marktes, über bekannte auktionshäuser und händler, in köln, in london, in paris. das war kein fehler, das war das system. ein werk, das einmal durch ein großes haus gegangen war, bekam mit jedem verkauf mehr gewicht. stand es erst in einem katalog, wurde es im nächsten katalog zitiert. bestätigte ein bekannter experte ein bild, wurde sein name zum argument für das nächste. so bestätigte werner spies, einer der wichtigsten kenner von max ernst und lange direktor am centre pompidou in paris, mehrere werke als echt, die in wahrheit von beltracchi stammten, darunter einen angeblichen ernst mit dem titel la forêt. ein solches urteil ist im markt fast so viel wert wie das bild selbst, denn die meisten käufer kaufen nicht mit den augen allein, sie kaufen mit dem vertrauen, dass schon jemand genauer hingesehen hat als sie. beltracchi malte also nicht nur bilder und geschichten, er malte sich, schritt für schritt, auch das vertrauen des marktes gleich mit.",
+        "warum hat über so lange zeit niemand laut widersprochen? ein teil der antwort ist einfach und ein wenig peinlich für alle beteiligten. der markt für moderne kunst boomte, neue, bisher unbekannte werke bekannter maler waren genau das, was alle suchten, und wer einen solchen fund als erster anbieten konnte, verdiente gut daran. zweifel bremsen ein geschäft, begeisterung beschleunigt es. dazu kam, dass die lücken in den werkverzeichnissen echt waren. viele arbeiten aus der zeit vor dem zweiten weltkrieg sind verloren, zerstört oder nie fotografiert worden. ein neu auftauchendes bild war also kein wunder, sondern genau die art von glücksfall, von der händler und sammler träumen. und wer wollte schon derjenige sein, der einen echten campendonk oder einen echten ernst für falsch erklärt und sich damit vor der ganzen branche blamiert? so sahen viele hin, aber kaum jemand sah lange genug hin, um die einfachen fragen zu stellen. werner jägers zum beispiel war in den frühen dreißiger jahren noch ein jugendlicher, also viel zu jung, um mit flechtheim befreundet gewesen zu sein und eine große sammlung aufzubauen. auch seine biografie passte schlecht zu der erzählung von der engen freundschaft mit einem jüdischen galeristen. diese widersprüche lagen nicht in einem tresor, sie lagen offen da. sie wurden nur erst gelesen, als es schon zu spät war.",
+        "das ende kam dann nicht durch ein geschultes auge, nicht durch einen mutigen experten und auch nicht durch einen hinweis aus dem markt. es kam aus einem labor. der käufer des roten bildes mit pferden ließ das werk untersuchen, und der farbspezialist nicholas eastaugh in london fand in der farbe titanweiß. das klingt harmlos, ist es aber nicht. titanweiß wurde als farbe für künstler erst nach 1914 üblich und war zu der zeit, in der campendonk das bild gemalt haben sollte, so noch nicht zu haben. ein bild aus dem jahr 1914 kann schlicht keine farbe enthalten, die es 1914 noch nicht gab. beltracchi hatte, so stellte sich später heraus, sonst sehr genau auf seine materialien geachtet und meist mit zinkweiß gearbeitet, das in die zeit passte. bei diesem bild aber war ihm eine fertige farbe dazwischen geraten, deren tube nicht verriet, was wirklich in ihr steckte. jahrzehnte voller erfundener geschichten, gefälschter etiketten und gestellter fotos wurden also nicht von einer noch besseren geschichte besiegt, sondern von einem einzigen ehrlichen bestandteil: der farbe selbst log nicht, sie war nur zu jung für ihre rolle.",
+        "von da an ging es schnell, und es ging gründlich. das rathgen-forschungslabor der staatlichen museen zu berlin untersuchte weitere verdächtige bilder aus dem umfeld der angeblichen sammlung jägers und fand auch dort farben und pigmentmischungen, die zu den angegebenen entstehungsjahren nicht passten, darunter moderne phthalocyanin-pigmente. die etiketten auf den rückseiten erwiesen sich bei genauer prüfung ebenfalls als gemacht, mit modernem klebstoff und künstlich gealtertem papier. am 27. august 2010 wurden wolfgang und helene beltracchi festgenommen. vor dem landgericht köln kam es 2011 zu einer verständigung: die angeklagten gestanden, und im gegenzug blieb der prozess auf vierzehn bilder begrenzt. das ist ein wichtiger punkt, den man sauber auseinanderhalten muss. verurteilt wurde beltracchi für vierzehn fälschungen, drei unter dem namen campendonk, fünf als max ernst, zwei als andré derain, zwei als max pechstein, je eine als fernand léger und kees van dongen. was darüber hinaus an zahlen durch bücher, filme und interviews geistert, sind zum teil seine eigenen angaben und zum teil schätzungen der ermittler. beltracchi selbst sprach später von etwa dreihundert bildern und rund fünfzig betroffenen künstlern über viele jahre hinweg. bewiesen vor gericht ist das nicht, und genau deshalb gehört es in eine akte als seine behauptung und nicht als tatsache.",
+        "das urteil fiel am 27. oktober 2011. wolfgang beltracchi bekam sechs jahre haft, helene beltracchi vier jahre, der mitangeklagte otto schulte-kellinghaus, der beim verkauf geholfen hatte, fünf jahre, und helenes schwester jeanette spurzem eine bewährungsstrafe von einem jahr und neun monaten. wolfgang beltracchi kam im januar 2015 wieder frei, nach etwas mehr als drei jahren. der käufer des roten bildes mit pferden klagte danach zivilrechtlich gegen das auktionshaus lempertz, und das landgericht köln gab ihm 2012 im kern recht: wer ein solches werk verkauft, kann sich nicht einfach darauf zurückziehen, nur vermittelt zu haben. für den markt war das fast so wichtig wie das strafurteil selbst, denn es verschob die frage von wer hat gemalt hin zu wer hat geprüft und wer haftet, wenn die prüfung nicht reicht.",
+        "was bleibt von diesem fall, wenn die schlagzeilen alt sind und die bilder längst aus den katalogen gestrichen wurden? zuerst eine einfache regel, die im alltag leicht untergeht: herkunft ist kein schmuck an einem werk, sie ist ein teil des werkes. ein bild ohne lückenlose, prüfbare geschichte ist nicht automatisch falsch, aber es ist ein anderes, schwächeres angebot als ein bild mit belegen, die auch einer zweiten und dritten prüfung standhalten. zweitens zeigt der fall, wie viel im kunstmarkt auf vertrauen läuft und wie wenig dieses vertrauen manchmal geprüft wird. ein bekannter experte, ein großes auktionshaus, ein schöner katalog, das alles fühlt sich nach sicherheit an, ist aber keine. sicherheit entsteht erst dort, wo jemand das material selbst untersuchen darf, wo zweifel willkommen sind und wo ein nein keine karriere kostet. und drittens, und das ist vielleicht der stillste punkt der ganzen geschichte: die fälschungen hängen zum teil bis heute irgendwo, unerkannt, in wohnräumen und sammlungen, als schöne bilder mit falschen namen. ihr wert steht und fällt nicht mit ihrer schönheit, sondern mit einer unterschrift, die nie die des malers war. beltracchi hat oft gesagt, er habe die bilder gemalt, die die maler selbst gern gemalt hätten. das klingt charmant, bis man sich erinnert, wer dafür bezahlt hat und wer darauf vertraut hat. malen konnte er. was ihm fehlte, war nie das talent. es war der wille, dieses talent unter dem eigenen namen klein anzufangen, statt es groß unter fremden namen zu verkaufen.",
+        "lesezeit: etwa acht minuten. hinweis: diese akte erzählt einen abgeschlossenen, gerichtlich entschiedenen fall. vorwürfe, geständnis und urteil sind im text getrennt. sie ist keine rechtsberatung für einen einzelfall.",
+        "hashtags: #kunstfälschung #beltracchi #provenienz #kunstrecht #auktion #bothyandbjörk"
+      ],
+      "source": "quellen: landgericht köln, urteil vom 27. oktober 2011, berichtet unter anderem bei bbc news und in der britannica zum fall beltracchi. stiftung preußischer kulturbesitz, rathgen-forschungslabor, pressebericht vom 10. januar 2012 zu den naturwissenschaftlichen untersuchungen im fall sammlung jägers, abrufbar über preussischer-kulturbesitz.de. projekt alfred flechtheim, seite zur sammlung jägers mit darstellung der gefälschten etiketten und der inszenierten innenraumfotos, abrufbar über alfredflechtheim.com. goethe-institut, darstellung des falls und der rolle der experten. zum verkauf des roten bildes mit pferden über lempertz im november 2006 für 2,88 millionen euro an trasteco und zur anschließenden zivilklage siehe die berichterstattung zum landgericht köln 2012. alle angaben zu einer gesamtzahl von rund dreihundert fälschungen sind als eigene angabe beltracchis gekennzeichnet und nicht gegenstand des urteils von 2011.",
+      "credits": "Kollage selbst erstellt. Gemälde: André Derain, Charing Cross Bridge, London, 1906, National Gallery of Art, Washington — gemeinfrei via Wikimedia Commons.",
+      "hashtags": [
+        "#Kunstfälschung",
+        "#Beltracchi",
+        "#Provenienz",
+        "#Kunstrecht",
+        "#Auktion",
+        "#BothyAndBjork"
+      ]
     },
     {
-     "h": "verantwortlich für den inhalt",
-     "p": [
-      "verantwortlich für den inhalt dieser seite gemäß § 18 abs. 2 mstv ist Laurens Hammermeister, Deepenbrookkamp 1, 22523 Hamburg."
-     ]
+      "slug": "akte-02-hamburger-akte",
+      "category": "akten",
+      "kicker": "akte 02 / veröffentlicht",
+      "date": "2026-12-12",
+      "title": "die hamburger akte",
+      "seoTitle": "Die Hamburger Akte: Ägyptische Antiquitäten, ein Urteil und 32 Millionen Euro",
+      "teaser": "ägyptische antiquitäten, ein urteil und 32 millionen euro einziehung — provenienz, geldwäsche und kulturgutschutz, ausführlich aufgerollt.",
+      "image": "assets/kollage-hamburger-akte.svg",
+      "imageAlt": "Bothy & Björk Akte 02, Hamburger Akte: Papierkollage mit schwarz-weißer Büste einer ägyptischen Herrscherin über der Hamburger Speicherstadt — Provenienz, Geldwäsche und Kulturgutschutz",
+      "caption": "kollage ägyptische büsten, speicherstadt hamburg",
+      "body": [
+        "eine büste der kleopatra, eine stele mit dem namen tutanchamuns, die grabausstattung einer prinzessin. am 24. august 2026 verurteilte ein hamburger strafgericht zwei kinder eines deutschen antiquitätenhändlers wegen geldwäsche, ordnete die einziehung von 32 millionen euro an und verhängte geldstrafen von mehr als 120.000 euro. die namen wurden nicht offengelegt. beide haben berufung eingelegt.",
+        "die stücke sollen an den louvre abu dhabi verkauft worden sein, ein goldener sarkophag ging an das metropolitan museum of art in new york. zusammen summieren sich die verkäufe auf rund 70 millionen euro. der kleopatra-kopf allein brachte 35 millionen, die tutanchamun-stele 8,5 millionen. in einer rechnung wurden särge und ein fayum-porträt als geschenke der großeltern dargestellt. eine solche geschichte soll helfen, die herkunft zu belegen. hier wird aus einem kunstgeschäft ein strafverfahren.",
+        "rechtlich geht es um geldwäsche nach § 261 stgb: wer ein objekt aus einer rechtswidrigen tat erwirbt, besitzt oder seine herkunft verschleiert, macht sich strafbar, auch lange nach der ursprünglichen plünderung. die einziehung nach §§ 73 ff. stgb nimmt den wirtschaftlichen vorteil, deshalb stehen 32 millionen einziehung neben gut 120.000 euro geldstrafe. dazu kommen sorgfaltspflichten aus dem kulturgutschutzgesetz und dem geldwäschegesetz, die den gewerblichen handel zur herkunftsprüfung verpflichten.",
+        "für dich als sammler bleibt eine einfache linie. nach § 935 bgb ist an gestohlenen sachen kein gutgläubiger erwerb möglich, ein hoher preis und eine schöne rechnung heilen keinen fehlenden titel. provenienz ist deshalb keine katalogpoesie, sie ist der eigentliche wert eines stücks. wer sie nicht belegen kann, kauft ein risiko, kein objekt."
+      ],
+      "source": "the art newspaper, bericht vom 31. august 2026 zum hamburger urteil vom 24. august 2026, theartnewspaper.com.",
+      "credits": "kollage selbst erstellt.",
+      "hashtags": [
+        "#kunstkriminalität",
+        "#provenienz",
+        "#geldwäsche",
+        "#kulturgutschutz",
+        "#antiquitäten",
+        "#financialcrime",
+        "#hamburg",
+        "#understatementluxury",
+        "#bothyandbjork"
+      ]
     },
     {
-     "h": "hinweis",
-     "p": [
-      "die beiträge auf dieser seite dienen der information und einordnung. sie sind keine rechtsberatung und ersetzen keine beratung im einzelfall."
-     ]
+      "slug": "akte-01-ferrari",
+      "category": "akten",
+      "kicker": "akte 01 / veröffentlicht",
+      "date": "2026-12-12",
+      "title": "ein modellauto kann ein kunstwerk verletzen",
+      "seoTitle": "Ein Modellauto kann ein Kunstwerk verletzen — Ferrari 250 GTO, Urheberrecht und Designrecht, Urteil Mailand",
+      "teaser": "mailand, der ferrari 250 gto und die frage, wann eine autoform urheberrechtlich geschützt ist.",
+      "image": "assets/kollage-ferrari-urteil.svg",
+      "imageAlt": "Bothy & Björk Akte 01, Ferrari-Urteil Mailand: Papierkollage mit großem rotem Ferrari 250 GTO Designklassiker, Richterhammer und winziger Figur — Urheberrecht und Designrecht",
+      "caption": "kollage ferrari 250 gto, mailand",
+      "body": [
+        "ein modellauto kann ein kunstwerk verletzen. in mailand ging es genau darum. ein hersteller hatte ferrari-reproduktionen weiter verkauft, nachdem seine lizenz ausgelaufen und auch die frist zum abverkauf der restbestände vorbei war. ferrari klagte und berief sich darauf, dass die formen seiner autos urheberrechtlich geschützt seien.",
+        "das berufungsgericht erkannte urheberrechtsschutz für den 250 gto, den testarossa, den 250 gt swb und den california spyder an. bei den rennwagen 500 f2, dino 156 f1 und 312 p dagegen nicht, weil sich nicht belegen ließ, dass ihre form über technik und aerodynamik hinaus frei gestaltet war. man will heute genauer wissen, was an einer form frei gewählt ist und was die technik vorgibt.",
+        "in italien verlangt artikel 2 nummer 10 des urheberrechtsgesetzes schöpferischen charakter und künstlerischen wert. der europäische gerichtshof hat in cofemel und mio und konektra klargestellt, dass museum und anerkennung originalität nur bestätigen, nicht ersetzen. in deutschland schützt § 2 urhg auch werke der angewandten kunst, daneben steht das eingetragene design."
+      ],
+      "source": "canella camaiora, analyse zum urteil des berufungsgerichts mailand nr. 2051/2026 vom 30. juni 2026.",
+      "credits": "referenzmotiv ferrari 250 gto 1962 über m4carbine.net und wallpaperflare, kollage selbst erstellt.",
+      "hashtags": [
+        "#urheberrecht",
+        "#designrecht",
+        "#kunstrecht",
+        "#ferrari250gto",
+        "#designklassiker",
+        "#provenienz",
+        "#understatementluxury",
+        "#bothyandbjork"
+      ]
     }
-   ]
-  },
-  "datenschutz": {
-   "title": "datenschutz",
-   "blocks": [
+  ],
+  "products": [
     {
-     "h": "verantwortlicher",
-     "address": [
-      "Laurens Hammermeister",
-      "Deepenbrookkamp 1",
-      "22523 Hamburg"
-     ],
-     "p": [
-      "e-mail: hej@bothyandbjork.com"
-     ]
+      "slug": "lampe-01-facetten-staender",
+      "category": "objekte",
+      "kicker": "objekt / prototyp n°1",
+      "date": "2026-12-30",
+      "title": "stehlampe n°01 — der facetten-ständer",
+      "seoTitle": "Stehlampe N°01 aus einem gefundenen Facetten-Ständer | Bothy & Björk",
+      "teaser": "ein xxl-ständer mit facettenschliff, für 20 euro gefunden — unser erster prototyp. daraus wird eine stehlampe mit großem leinenschirm.",
+      "image": "assets/lampe-01-prototyp.svg",
+      "imageAlt": "Skizze der Stehlampe N°01: ein hoher, facettierter Ständer in Grautönen mit großem, hellem Leinenschirm",
+      "caption": "prototyp n°1 / skizze — das echte stück wird fotografiert, sobald es steht",
+      "price": "zielpreis der serie: 590–890 €",
+      "status": "prototyp im bau — noch nicht im verkauf",
+      "body": [
+        "gefunden am 30. dezember 2026, für 20 euro: ein xxl-ständer mit facettenschliff, innen hohl, oben offen, schwer und ruhig. manche dinge sucht man monatelang. dieses stand einfach da.",
+        "daraus wird unsere erste lampe: das kabel läuft innen, die fassung sitzt auf einer scheibe über der öffnung — ohne bohren, ohne schaden, jederzeit rückbaubar. darüber ein großer, ruhiger leinenschirm, wie ihn die alten häuser in flandern und holland tragen.",
+        "die lampe ist der anfang einer linie: lampenfüße aus antiken tonkrügen und olivengefäßen, aus kapitellen und steinfragmenten, aus altholz-balken und baumstämmen. jedes stück ein unikat, jedes mit seiner geschichte im stückpass.",
+        "ehrlich zum stand: das hier ist ein prototyp. verkauft wird erst, wenn die lampe geprüft ist und alle formalien stehen — bei elektrogeräten ist das keine bürokratie, sondern anstand. wer den bau verfolgen will, findet ihn auf instagram, schritt für schritt."
+      ],
+      "source": "",
+      "credits": "Skizze selbst erstellt. Das Fundstück wurde am 30.12.2026 für 20 € erworben; das Foto des fertigen Stücks folgt.",
+      "hashtags": [
+        "#fundmaterial",
+        "#unikat",
+        "#stehlampe",
+        "#understatementluxury"
+      ]
     },
     {
-     "h": "das kurze vorweg",
-     "p": [
-      "diese seite ist eine statische webseite. sie setzt keine cookies, nutzt kein tracking und keine analyse-tools und enthält keine kontaktformulare. personenbezogene daten fallen nur an, soweit sie für den technischen betrieb der seite nötig sind oder du mir selbst eine e-mail schreibst."
-     ]
+      "slug": "wandobjekt-steinfische",
+      "category": "objekte",
+      "kicker": "objekt / linie b — wandobjekte",
+      "date": "2026-12-30",
+      "title": "wandobjekt — schwarm aus steinfischen",
+      "seoTitle": "Wandobjekt aus verwitterten Steinfischen | Bothy & Björk",
+      "teaser": "verwitterte fische aus stein, als schwarm über dem kamin oder über dem bett. einzeln oder als set — jedes stück ein fund, keiner wie der andere.",
+      "image": "assets/objekt-steinfische.svg",
+      "imageAlt": "Skizze eines Wandobjekts: sechs stilisierte Fische aus Stein in Grautönen, als Schwarm angeordnet",
+      "caption": "linie b / skizze — die ersten fundstücke werden gerade kuratiert",
+      "price": "einzeln 49–119 € · set (7 stück) 390–590 €",
+      "status": "in vorbereitung",
+      "body": [
+        "an der küste schwimmen sie seit jahrhunderten an den häusern vorbei: fische aus stein, verwittert, grau, jeder ein bisschen anders. wir sammeln sie — aus gärten, von auktionen, aus nachlässen — und hängen sie als schwarm.",
+        "rückseitig bekommt jeder fisch eine messing-aufhängung, von hand eingeklebt. als set kuratieren wir den größenverlauf, wie ein schwarm eben schwimmt: die großen vorn, die kleinen hinterher.",
+        "kein elektro, kein schnickschnack — stein, zeit und salzluft. das erste set entsteht gerade."
+      ],
+      "source": "",
+      "credits": "Skizze selbst erstellt.",
+      "hashtags": [
+        "#steinfisch",
+        "#wandobjekt",
+        "#fundmaterial",
+        "#unikat"
+      ]
     },
     {
-     "h": "hosting",
-     "p": [
-      "diese seite wird über GitHub Pages gehostet (GitHub, Inc., USA). beim aufruf der seite verarbeitet GitHub technisch notwendige zugriffsdaten in server-logfiles, etwa ip-adresse, datum und uhrzeit des zugriffs, aufgerufene seite und browsertyp. das ist für den sicheren betrieb der seite erforderlich (art. 6 abs. 1 lit. f dsgvo). auf diese verarbeitung habe ich keinen einfluss; es gelten ergänzend die datenschutzbestimmungen von GitHub."
-     ]
-    },
-    {
-     "h": "schriftart",
-     "p": [
-      "diese seite lädt keine externen schriftarten. verwendet wird die monospace-schrift deines geräts, es werden dafür keine daten an dritte übermittelt."
-     ]
-    },
-    {
-     "h": "kontakt per e-mail",
-     "p": [
-      "wenn du mir eine e-mail schreibst, verarbeite ich deine angaben aus der nachricht, um deine anfrage zu bearbeiten und zu beantworten. rechtsgrundlage ist art. 6 abs. 1 lit. b dsgvo, soweit deine anfrage auf einen vertrag oder vorvertragliche maßnahmen zielt, andernfalls art. 6 abs. 1 lit. f dsgvo. ich lösche die nachricht, sobald sie für den zweck nicht mehr benötigt wird und keine gesetzlichen aufbewahrungspflichten entgegenstehen."
-     ]
-    },
-    {
-     "h": "deine rechte",
-     "p": [
-      "dir stehen die rechte auf auskunft (art. 15 dsgvo), berichtigung (art. 16 dsgvo), löschung (art. 17 dsgvo), einschränkung der verarbeitung (art. 18 dsgvo) und datenübertragbarkeit (art. 20 dsgvo) zu. einer verarbeitung auf grundlage von art. 6 abs. 1 lit. f dsgvo kannst du aus gründen, die sich aus deiner besonderen situation ergeben, widersprechen (art. 21 dsgvo). wende dich dafür einfach per e-mail an mich.",
-      "außerdem hast du das recht, dich bei einer datenschutz-aufsichtsbehörde zu beschweren, etwa beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit."
-     ]
-    },
-    {
-     "h": "newsletter",
-     "p": [
-      "für den newsletter nutzen wir brevo als auftragsverarbeiter. die anmeldung erfolgt im double-opt-in-verfahren, gespeichert werden e-mail-adresse und einwilligungsnachweis. zweck ist der monatliche versand, rechtsgrundlage deine einwilligung, widerruf jederzeit über den abmeldelink in jeder ausgabe."
-     ]
+      "slug": "kerzenstaender-flussstein",
+      "category": "objekte",
+      "kicker": "objekt / linie c — kleinware",
+      "date": "2026-12-30",
+      "title": "kerzenständer aus flusssteinen",
+      "seoTitle": "Kerzenständer aus gestapelten Flusssteinen | Bothy & Björk",
+      "teaser": "gestapelte flusssteine, punktuell verbunden, oben eine stumpenkerze. das kleinste stück der werkstatt — und das, mit dem alles anfing: steine, die still halten.",
+      "image": "assets/objekt-kerzenstaender.svg",
+      "imageAlt": "Skizze eines Kerzenständers aus fünf gestapelten, flachen Flusssteinen in Grautönen mit einer dunklen Stumpenkerze",
+      "caption": "linie c / skizze — die ersten stücke entstehen gerade",
+      "price": "39–79 €",
+      "status": "in vorbereitung",
+      "body": [
+        "man kennt sie von strandspaziergängen: steintürme, die jemand gebaut und dem wind überlassen hat. unsere bleiben: flusssteine, nach form gestapelt, probe gestellt und dann punktuell verbunden, bis der turm still hält.",
+        "oben sitzt eine flache auflage für die stumpenkerze. jeder ständer ist so hoch wie seine steine es wollten — zwei höhen, keine zwei gleichen.",
+        "das kleinste stück der werkstatt und der anfang der linie: wer eine lampe von uns hat, stellt ihn daneben."
+      ],
+      "source": "",
+      "credits": "Skizze selbst erstellt.",
+      "hashtags": [
+        "#flussstein",
+        "#kerzenständer",
+        "#handgemacht",
+        "#unikat"
+      ]
     }
-   ],
-   "stand": "stand: dezember 2026"
-  },
-  "newsletter": {
-   "title": "newsletter",
-   "lede": "einmal im monat ein ruhiger brief: die akte des monats, ein holy grail aus dem understatement guide, ein haus oder ort und ein rechtlicher blick. erste ausgabe anfang januar 2027."
+  ],
+  "pages": {
+    "objekte": {
+      "title": "objekte",
+      "lede": "wir stellen selbst her: lampen und objekte aus fundmaterial — antike krüge und olivengefäße, geschnitzte kapitelle und steinfragmente, altholz-balken, baumstämme, flusssteine. drei linien: lampen, wandobjekte aus stein, kerzenständer aus flusssteinen. jedes stück ein unikat und bekommt einen stückpass mit seiner herkunft: wo es gefunden wurde, was es war, was es jetzt ist.",
+      "emptyTitle": "die ersten stücke entstehen gerade",
+      "emptyText": "prototyp n°1 ist im bau. sobald ein stück fertig und geprüft ist, steht es hier mit bild, stückpass und preis."
+    },
+    "bothy": {
+      "title": "bothy",
+      "lede": "später: ein haus in schweden. das langfristige ziel von bothy & björk ist ein kleines heritage retreat — die bothy kommt erst, wenn es etwas zu vermieten gibt. bis dahin bleibt sie ein teaser, und dieser bereich wächst als kachel-struktur mit: jedes haus, jede etappe bekommt später eine eigene seite.",
+      "image": "assets/kollage-bothy-bjork-start.svg",
+      "imageAlt": "Bothy & Björk: Papierkollage mit schottischer Bothy, Birke und Designklassiker",
+      "caption": "bothy & björk / startkollage",
+      "credits": "Kollage selbst erstellt.",
+      "emptyTitle": "noch kein haus, noch keine vermietung",
+      "emptyText": "schutz und licht, schottland und skandinavien — mehr gibt es hier, sobald es wirklich etwas zu zeigen gibt."
+    },
+    "impressum": {
+      "title": "impressum",
+      "blocks": [
+        {
+          "h": "angaben gemäß § 5 ddg",
+          "address": [
+            "Laurens Hammermeister",
+            "Deepenbrookkamp 1",
+            "22523 Hamburg"
+          ],
+          "p": [
+            "e-mail: hej@bothyandbjork.com"
+          ]
+        },
+        {
+          "h": "verantwortlich für den inhalt",
+          "p": [
+            "verantwortlich für den inhalt dieser seite gemäß § 18 abs. 2 mstv ist Laurens Hammermeister, Deepenbrookkamp 1, 22523 Hamburg."
+          ]
+        },
+        {
+          "h": "hinweis",
+          "p": [
+            "die beiträge auf dieser seite dienen der information und einordnung. sie sind keine rechtsberatung und ersetzen keine beratung im einzelfall."
+          ]
+        }
+      ]
+    },
+    "datenschutz": {
+      "title": "datenschutz",
+      "blocks": [
+        {
+          "h": "verantwortlicher",
+          "address": [
+            "Laurens Hammermeister",
+            "Deepenbrookkamp 1",
+            "22523 Hamburg"
+          ],
+          "p": [
+            "e-mail: hej@bothyandbjork.com"
+          ]
+        },
+        {
+          "h": "das kurze vorweg",
+          "p": [
+            "diese seite ist eine statische webseite. sie setzt keine cookies, nutzt kein tracking und keine analyse-tools und enthält keine kontaktformulare. personenbezogene daten fallen nur an, soweit sie für den technischen betrieb der seite nötig sind oder du mir selbst eine e-mail schreibst."
+          ]
+        },
+        {
+          "h": "hosting",
+          "p": [
+            "diese seite wird über GitHub Pages gehostet (GitHub, Inc., USA). beim aufruf der seite verarbeitet GitHub technisch notwendige zugriffsdaten in server-logfiles, etwa ip-adresse, datum und uhrzeit des zugriffs, aufgerufene seite und browsertyp. das ist für den sicheren betrieb der seite erforderlich (art. 6 abs. 1 lit. f dsgvo). auf diese verarbeitung habe ich keinen einfluss; es gelten ergänzend die datenschutzbestimmungen von GitHub."
+          ]
+        },
+        {
+          "h": "schriftart",
+          "p": [
+            "diese seite lädt keine externen schriftarten. verwendet wird die monospace-schrift deines geräts, es werden dafür keine daten an dritte übermittelt."
+          ]
+        },
+        {
+          "h": "kontakt per e-mail",
+          "p": [
+            "wenn du mir eine e-mail schreibst, verarbeite ich deine angaben aus der nachricht, um deine anfrage zu bearbeiten und zu beantworten. rechtsgrundlage ist art. 6 abs. 1 lit. b dsgvo, soweit deine anfrage auf einen vertrag oder vorvertragliche maßnahmen zielt, andernfalls art. 6 abs. 1 lit. f dsgvo. ich lösche die nachricht, sobald sie für den zweck nicht mehr benötigt wird und keine gesetzlichen aufbewahrungspflichten entgegenstehen."
+          ]
+        },
+        {
+          "h": "deine rechte",
+          "p": [
+            "dir stehen die rechte auf auskunft (art. 15 dsgvo), berichtigung (art. 16 dsgvo), löschung (art. 17 dsgvo), einschränkung der verarbeitung (art. 18 dsgvo) und datenübertragbarkeit (art. 20 dsgvo) zu. einer verarbeitung auf grundlage von art. 6 abs. 1 lit. f dsgvo kannst du aus gründen, die sich aus deiner besonderen situation ergeben, widersprechen (art. 21 dsgvo). wende dich dafür einfach per e-mail an mich.",
+            "außerdem hast du das recht, dich bei einer datenschutz-aufsichtsbehörde zu beschweren, etwa beim Hamburgischen Beauftragten für Datenschutz und Informationsfreiheit."
+          ]
+        },
+        {
+          "h": "newsletter",
+          "p": [
+            "für den newsletter nutzen wir brevo als auftragsverarbeiter. die anmeldung erfolgt im double-opt-in-verfahren, gespeichert werden e-mail-adresse und einwilligungsnachweis. zweck ist der monatliche versand, rechtsgrundlage deine einwilligung, widerruf jederzeit über den abmeldelink in jeder ausgabe."
+          ]
+        }
+      ],
+      "stand": "stand: dezember 2026"
+    },
+    "newsletter": {
+      "title": "newsletter",
+      "lede": "einmal im monat ein ruhiger brief: die akte des monats, ein holy grail aus dem understatement guide, ein haus oder ort und ein rechtlicher blick. erste ausgabe anfang januar 2027."
+    }
   }
- }
 }

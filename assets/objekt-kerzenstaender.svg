@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640">
+<rect width="720" height="640" fill="#f7f6f1"/>
+<ellipse cx="362.0" cy="529.0" rx="150.0" ry="31.0" fill="#b9b5aa"/><ellipse cx="356.0" cy="476.0" rx="131.0" ry="28.0" fill="#d8d4c9"/><ellipse cx="364.0" cy="428.0" rx="114.0" ry="26.0" fill="#8f8b81"/><ellipse cx="353.0" cy="384.0" rx="95.0" ry="24.0" fill="#d8d4c9"/><ellipse cx="354.0" cy="344.0" rx="75.0" ry="22.0" fill="#b9b5aa"/>
+<rect x="338" y="210" width="44" height="118" fill="#141310"/>
+<path d="M 360 190 q 10 14 0 24 q -10 -10 0 -24" fill="#8f8b81"/>
+<text x="360" y="610" font-family="monospace" font-size="21" fill="#141310" text-anchor="middle">kerzenständer — skizze</text>
+</svg>
